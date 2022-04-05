@@ -28,7 +28,7 @@ _Pulled using this code_
 ![image](https://user-images.githubusercontent.com/89227313/161827229-189a9e02-0ad1-4fed-b695-42855442d269.png)
 
 
-### Swiping
+## Swiping
 
 _To swipe through photos_
 
