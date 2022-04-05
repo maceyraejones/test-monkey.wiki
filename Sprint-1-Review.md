@@ -21,6 +21,12 @@ _Photos are pulled from MongoDB_
 ![testmon](https://user-images.githubusercontent.com/89227313/161820734-5a4e310a-da24-4333-bb40-cd1c402e3698.png)
 
 ![testmon2](https://user-images.githubusercontent.com/89227313/161820745-28bb3f0d-2bb5-4095-9620-7a163b818cee.png)
+_Pulled using this code_
+
+[data.js](https://github.com/maceyraejones/test-monkey/blob/main/backend/data/data.js)
+
+![image](https://user-images.githubusercontent.com/89227313/161827229-189a9e02-0ad1-4fed-b695-42855442d269.png)
+
 
 ### Swiping
 
