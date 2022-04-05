@@ -4,13 +4,13 @@
 
 _This is the code that connects to our database_
 
-[db.js](github.com/maceyraejones/test-monkey/blob/main/backend/connect/db.js)
+[db.js](https://github.com/maceyraejones/test-monkey/blob/main/backend/connect/db.js)
 
 ![image](https://user-images.githubusercontent.com/89227313/161822203-af0db771-940d-411f-af92-77b392e115f1.png)
 
 _Routes for inserting_
 
-[crud.js](github.com/maceyraejones/test-monkey/blob/main/backend/routes/crud.js)
+[Crud.js](https://github.com/maceyraejones/test-monkey/blob/main/backend/routes/Crud.js)
 
 ![image](https://user-images.githubusercontent.com/89227313/161822305-9b13ad92-9efe-4fe9-a117-9db4c2c8bdf5.png)
 
@@ -26,7 +26,7 @@ _Photos are pulled from MongoDB_
 
 _To swipe through photos_
 
-[Cards.jsx](github.com/maceyraejones/test-monkey/blob/main/react-frontend/src/components/Cards.jsx)
+[Cards.jsx](https://github.com/maceyraejones/test-monkey/blob/main/react-frontend/src/components/Cards.jsx)
 
 ![image](https://user-images.githubusercontent.com/89227313/161823103-b47bc2d0-d73f-4177-9e46-348312ed040b.png)
 
