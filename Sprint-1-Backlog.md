@@ -1,4 +1,14 @@
-To Do: 
+## **Done**
+
+- [ ] Create in CRUD
+
+add screenshot
+
+- [ ] Connect to Database
+
+add screenshot
+
+## **To Do**
 
 - [ ] Delete random textbox 
 
