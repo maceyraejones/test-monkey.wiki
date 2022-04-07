@@ -79,6 +79,10 @@ module.exports = connectDB;
 
 ![cap1](https://user-images.githubusercontent.com/89227313/162195120-83960d28-b2de-408d-8ee9-219872ce34e2.PNG)
 
-- [ ] Add to Cart
+- [ ] Like feature
 
-* Give users an option to add to cart after they swipe right on the animal 
+* Give users an option to "like" the animal with a thumbs up symbol
+
+- [ ] Deploy on Heroku
+ 
+* Final product
