@@ -81,7 +81,7 @@ module.exports = connectDB;
 
 - [ ] Like feature
 
-* Give users an option to "like" the animal with a thumbs up symbol
+* Give users an option to "like" the animal with a thumbs up symbol 👍 
 
 - [ ] Deploy on Heroku
  
